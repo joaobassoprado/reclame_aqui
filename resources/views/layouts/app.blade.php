@@ -143,7 +143,6 @@
                             @auth
                                 {{ Auth::user()->getName() }}
                             @else
-                                <script>window.location = "{{ route('login') }}";</script>
                             @endauth
                         </p>
                         {{-- @if (request()->session()->has('vgportal_perfil'))
@@ -152,7 +151,7 @@
                             </div>
                         @endif --}}
                         <div x-data="{}">
-                            <form method="POST" action="{{ route('logout') }}">
+                            {{-- <form method="POST" action="{{ route('logout') }}"> --}}
                                 @csrf
                                 <x-button label="SAIR" class="btn-sm w-[96px]" type="submit" />
                             </form>
@@ -161,7 +160,7 @@
                 </div>
             </div>
 
-            <x-menu activate-by-route>
+            {{-- <x-menu activate-by-route>
                 @if (Gate::forUser(Auth::user())->allows('admin.view-any'))
                     <x-menu-sub title="Administrador" icon="o-cog-6-tooth">
                     <x-menu-sub title="Cadastros" icon="o-plus">
@@ -175,9 +174,9 @@
                     </x-menu-sub>
                 @endif
                 {{-- <x-menu-item title="Usuários" icon="o-user" link="{{ route('dashboard') }}" /> --}}
-                <x-menu-item title="Reclamações" icon="o-exclamation-triangle" link="{{ route('dashboard') }}" />
+                {{-- <x-menu-item title="Reclamações" icon="o-exclamation-triangle" link="{{ route('dashboard') }}" /> --}}
 
-            </x-menu>
+            {{-- </x-menu> --}} --}}
         </x-slot:sidebar>
 
         <x-slot:content>

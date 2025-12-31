@@ -5,9 +5,9 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-class Permission extends Model
+class PDV extends Model
 {
     use HasFactory;
-
-    protected $fillable = ['permission', 'profile_id', 'value'];
+    
+    protected $fillable = ['codigo', 'nome', 'nome_fantasia'];
 }
